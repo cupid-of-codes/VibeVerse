@@ -1,0 +1,441 @@
+[
+  {
+    "id": "series_en_01",
+    "title": "Stranger Things",
+    "original_title": "Stranger Things",
+    "language": "English",
+    "year": 2016,
+    "seasons": 4,
+    "genres": [
+      "Sci-Fi",
+      "Horror",
+      "Retro Fantasy",
+      "Mystery"
+    ],
+    "mood_profile": [
+      "Nostalgic",
+      "Mysterious",
+      "Intense",
+      "Dark"
+    ],
+    "rating": 8.7,
+    "themes": [
+      "80s synth",
+      "upside down monsters",
+      "childhood camaraderie",
+      "secret laboratories",
+      "superpowers"
+    ],
+    "description": "In 1980s Indiana, a group of young friends witness supernatural forces and secret government exploits, backed by a pulsing retro synthesizer soundtrack."
+  },
+  {
+    "id": "series_en_02",
+    "title": "Dark",
+    "original_title": "Dark",
+    "language": "English",
+    "year": 2017,
+    "seasons": 3,
+    "genres": [
+      "Sci-Fi",
+      "Mystery",
+      "Psychological Thriller"
+    ],
+    "mood_profile": [
+      "Dark",
+      "Mysterious",
+      "Melancholic",
+      "Intense"
+    ],
+    "rating": 8.7,
+    "themes": [
+      "time travel paradox",
+      "intertwined genealogies",
+      "apocalypse",
+      "nuclear town",
+      "destiny"
+    ],
+    "description": "A family saga with a supernatural twist, set in a German town where the disappearance of two young children exposes the relationships among four families across different eras."
+  },
+  {
+    "id": "series_en_03",
+    "title": "Euphoria",
+    "original_title": "Euphoria",
+    "language": "English",
+    "year": 2019,
+    "seasons": 2,
+    "genres": [
+      "Teen Drama",
+      "Psychological",
+      "Neo-Noir"
+    ],
+    "mood_profile": [
+      "Dreamy",
+      "Dark",
+      "Melancholic",
+      "Intense"
+    ],
+    "rating": 8.3,
+    "themes": [
+      "glitter and neon",
+      "addiction",
+      "modern identity",
+      "haunting synth score",
+      "vulnerability"
+    ],
+    "description": "A look at teenage life in a suburban world drenched in purple neon, glitter tears, and intense emotional exploration."
+  },
+  {
+    "id": "series_en_04",
+    "title": "Severance",
+    "original_title": "Severance",
+    "language": "English",
+    "year": 2022,
+    "seasons": 1,
+    "genres": [
+      "Sci-Fi",
+      "Psychological Thriller",
+      "Mystery"
+    ],
+    "mood_profile": [
+      "Mysterious",
+      "Dark",
+      "Peaceful"
+    ],
+    "rating": 8.7,
+    "themes": [
+      "corporate dystopia",
+      "split memory",
+      "sterile retro-modernism",
+      "identity rebellion",
+      "existential dread"
+    ],
+    "description": "Mark leads a team of office workers whose memories have been surgically divided between their work and personal lives; a sinister conspiracy begins to unravel."
+  },
+  {
+    "id": "series_en_05",
+    "title": "Arcane",
+    "original_title": "Arcane",
+    "language": "English",
+    "year": 2021,
+    "seasons": 2,
+    "genres": [
+      "Animation",
+      "Steampunk",
+      "Action",
+      "Sci-Fi"
+    ],
+    "mood_profile": [
+      "Intense",
+      "Energetic",
+      "Melancholic",
+      "Dark"
+    ],
+    "rating": 9.0,
+    "themes": [
+      "sisterhood torn apart",
+      "hextech magic",
+      "class divide",
+      "visceral soundtrack",
+      "neon undercity"
+    ],
+    "description": "Set in utopian Piltover and the oppressed underground of Zaun, the story follows the origins of two iconic champions and the power that will tear them apart."
+  },
+  {
+    "id": "series_en_06",
+    "title": "Peaky Blinders",
+    "original_title": "Peaky Blinders",
+    "language": "English",
+    "year": 2013,
+    "seasons": 6,
+    "genres": [
+      "Crime",
+      "Period Drama",
+      "Action"
+    ],
+    "mood_profile": [
+      "Dark",
+      "Intense",
+      "Nostalgic"
+    ],
+    "rating": 8.8,
+    "themes": [
+      "industrial birmingham",
+      "post-war trauma",
+      "cillian murphy",
+      "swaggering rock music",
+      "gangster empire"
+    ],
+    "description": "A notorious gang in 1919 Birmingham, England, is led by the fierce Tommy Shelby, a crime boss set on moving up in the world no matter the cost."
+  },
+  {
+    "id": "series_en_07",
+    "title": "The Queen's Gambit",
+    "original_title": "The Queen's Gambit",
+    "language": "English",
+    "year": 2020,
+    "seasons": 1,
+    "genres": [
+      "Period Drama",
+      "Psychological"
+    ],
+    "mood_profile": [
+      "Intense",
+      "Peaceful",
+      "Nostalgic",
+      "Hopeful"
+    ],
+    "rating": 8.6,
+    "themes": [
+      "chess prodigy",
+      "60s elegance",
+      "addiction vs obsession",
+      "cold war competition",
+      "triumph"
+    ],
+    "description": "Orphaned at the tender age of nine, prodigious introvert Beth Harmon discovers and masters the game of chess in 1960s America, battling addictions."
+  },
+  {
+    "id": "series_en_08",
+    "title": "The Last of Us",
+    "original_title": "The Last of Us",
+    "language": "English",
+    "year": 2023,
+    "seasons": 1,
+    "genres": [
+      "Post-Apocalyptic",
+      "Drama",
+      "Survival"
+    ],
+    "mood_profile": [
+      "Melancholic",
+      "Intense",
+      "Dark",
+      "Hopeful"
+    ],
+    "rating": 8.8,
+    "themes": [
+      "surrogate fatherhood",
+      "fungal apocalypse",
+      "ruined overgrown cities",
+      "acoustic guitar",
+      "grief"
+    ],
+    "description": "After a global pandemic destroys civilization, a hardened survivor takes charge of a 14-year-old girl who may be humanity's last hope."
+  },
+  {
+    "id": "series_hi_01",
+    "title": "Sacred Games",
+    "original_title": "सेक्रेड गेम्स",
+    "language": "Hindi",
+    "year": 2018,
+    "seasons": 2,
+    "genres": [
+      "Neo-Noir",
+      "Crime Thriller",
+      "Mystery"
+    ],
+    "mood_profile": [
+      "Dark",
+      "Intense",
+      "Mysterious"
+    ],
+    "rating": 8.5,
+    "themes": [
+      "mumbai underworld",
+      "apocalyptic countdown",
+      "guruji cult",
+      "corrupt cops",
+      "mythological karma"
+    ],
+    "description": "A link in their pasts leads an honest Mumbai police officer to a fugitive gang boss, whose cryptic warning spurs the officer to save the city from cataclysm within 25 days."
+  },
+  {
+    "id": "series_hi_02",
+    "title": "Mirzapur",
+    "original_title": "मिर्ज़ापुर",
+    "language": "Hindi",
+    "year": 2018,
+    "seasons": 3,
+    "genres": [
+      "Crime",
+      "Action Thriller",
+      "Drama"
+    ],
+    "mood_profile": [
+      "Dark",
+      "Intense",
+      "Energetic"
+    ],
+    "rating": 8.5,
+    "themes": [
+      "hinterland mafia",
+      "carpet barons",
+      "kaleen bhaiya",
+      "blood feud",
+      "power hunger"
+    ],
+    "description": "A shocking incident at a wedding procession ignites a series of events entangling two families in the lawless belt of Purvanchal."
+  },
+  {
+    "id": "series_hi_03",
+    "title": "Panchayat",
+    "original_title": "पंचायत",
+    "language": "Hindi",
+    "year": 2020,
+    "seasons": 3,
+    "genres": [
+      "Comedy Drama",
+      "Slice of Life",
+      "Rural"
+    ],
+    "mood_profile": [
+      "Peaceful",
+      "Nostalgic",
+      "Hopeful"
+    ],
+    "rating": 8.9,
+    "themes": [
+      "village life phulera",
+      "simple humanity",
+      "warm friendships",
+      "rural india",
+      "humor"
+    ],
+    "description": "An engineering graduate takes up a job as a secretary of a gram panchayat in a remote Uttar Pradesh village due to lack of better job options, discovering the quirky warmth of Indian countryside."
+  },
+  {
+    "id": "series_hi_04",
+    "title": "Scam 1992: The Harshad Mehta Story",
+    "original_title": "स्कैम 1992",
+    "language": "Hindi",
+    "year": 2020,
+    "seasons": 1,
+    "genres": [
+      "Biographical Drama",
+      "Financial Thriller",
+      "Period"
+    ],
+    "mood_profile": [
+      "Energetic",
+      "Intense",
+      "Nostalgic"
+    ],
+    "rating": 9.3,
+    "themes": [
+      "90s bombay stock exchange",
+      "financial ambition",
+      "banking loopholes",
+      "iconic theme music",
+      "hubris"
+    ],
+    "description": "Set in 1980s & 90s Bombay, follows the life of stockbroker Harshad Mehta who took the stock market to dizzying heights and his catastrophic downfall."
+  },
+  {
+    "id": "series_hi_05",
+    "title": "Delhi Crime",
+    "original_title": "दिल्ली क्राइम",
+    "language": "Hindi",
+    "year": 2019,
+    "seasons": 2,
+    "genres": [
+      "Police Procedural",
+      "Crime Drama",
+      "Realistic"
+    ],
+    "mood_profile": [
+      "Dark",
+      "Intense",
+      "Melancholic"
+    ],
+    "rating": 8.5,
+    "themes": [
+      "meticulous police investigation",
+      "urban darkness",
+      "emmy winning",
+      "shefali shah",
+      "justice"
+    ],
+    "description": "Following the Delhi Police investigation into a gruesome high-profile case, led by DCP Vartika Chaturvedi with unyielding rigor and empathy."
+  },
+  {
+    "id": "series_hi_06",
+    "title": "The Family Man",
+    "original_title": "द फ़ैमिली मैन",
+    "language": "Hindi",
+    "year": 2019,
+    "seasons": 2,
+    "genres": [
+      "Action Thriller",
+      "Black Comedy",
+      "Espionage"
+    ],
+    "mood_profile": [
+      "Intense",
+      "Energetic",
+      "Mysterious"
+    ],
+    "rating": 8.7,
+    "themes": [
+      "middle class spy",
+      "national security",
+      "geopolitical tension",
+      "family balancing act",
+      "witty humor"
+    ],
+    "description": "A working-class man who is actually a senior counter-terrorism operative attempts to protect the nation from terrorists while protecting his family from his secretive profession."
+  },
+  {
+    "id": "series_hi_07",
+    "title": "Kohrra",
+    "original_title": "कोहरा",
+    "language": "Hindi",
+    "year": 2023,
+    "seasons": 1,
+    "genres": [
+      "Neo-Noir",
+      "Crime Mystery",
+      "Psychological Drama"
+    ],
+    "mood_profile": [
+      "Dark",
+      "Melancholic",
+      "Mysterious"
+    ],
+    "rating": 7.6,
+    "themes": [
+      "punjab winter fog",
+      "nri murder",
+      "generational dysfunction",
+      "secrets and lies",
+      "grim realism"
+    ],
+    "description": "When an NRI groom is found dead in the fog-drenched fields of Punjab days before his wedding, two cops untangle a web of family deceit."
+  },
+  {
+    "id": "series_hi_08",
+    "title": "Made in Heaven",
+    "original_title": "मेड इन हेवन",
+    "language": "Hindi",
+    "year": 2019,
+    "seasons": 2,
+    "genres": [
+      "Drama",
+      "Romance",
+      "Social"
+    ],
+    "mood_profile": [
+      "Romantic",
+      "Melancholic",
+      "Dreamy"
+    ],
+    "rating": 8.3,
+    "themes": [
+      "delhi big fat weddings",
+      "modern hypocrisies",
+      "lgbtq rights",
+      "ambition and elegance",
+      "behind the glamour"
+    ],
+    "description": "Two wedding planners navigate the lives of upscale Delhi families where lavish modern weddings clash with deep-seated orthodoxies and personal struggles."
+  }
+]

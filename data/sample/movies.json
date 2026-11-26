@@ -1,0 +1,670 @@
+[
+  {
+    "id": "movie_en_01",
+    "title": "Blade Runner 2049",
+    "original_title": "Blade Runner 2049",
+    "director": "Denis Villeneuve",
+    "language": "English",
+    "year": 2017,
+    "genres": [
+      "Sci-Fi",
+      "Cyberpunk",
+      "Neo-Noir",
+      "Mystery"
+    ],
+    "mood_profile": [
+      "Dark",
+      "Mysterious",
+      "Melancholic",
+      "Dreamy"
+    ],
+    "rating": 8.0,
+    "themes": [
+      "artificial intelligence",
+      "existentialism",
+      "neon cityscapes",
+      "loneliness",
+      "human soul"
+    ],
+    "description": "Officer K unearths a long-buried secret that has the potential to plunge what's left of society into chaos. A visually transcendent neo-noir drenched in orange radioactive haze and electric cyan rain."
+  },
+  {
+    "id": "movie_en_02",
+    "title": "Interstellar",
+    "original_title": "Interstellar",
+    "director": "Christopher Nolan",
+    "language": "English",
+    "year": 2014,
+    "genres": [
+      "Sci-Fi",
+      "Adventure",
+      "Drama"
+    ],
+    "mood_profile": [
+      "Hopeful",
+      "Intense",
+      "Melancholic",
+      "Dreamy"
+    ],
+    "rating": 8.7,
+    "themes": [
+      "space travel",
+      "parental devotion",
+      "time dilation",
+      "human survival",
+      "cosmic awe"
+    ],
+    "description": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival. An epic masterpiece exploring love across space and time dimensions."
+  },
+  {
+    "id": "movie_en_03",
+    "title": "Drive",
+    "original_title": "Drive",
+    "director": "Nicolas Winding Refn",
+    "language": "English",
+    "year": 2011,
+    "genres": [
+      "Neo-Noir",
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "mood_profile": [
+      "Dark",
+      "Intense",
+      "Romantic",
+      "Nostalgic"
+    ],
+    "rating": 7.8,
+    "themes": [
+      "neon night driving",
+      "protective violence",
+      "laconic hero",
+      "synth soundtrack",
+      "underworld"
+    ],
+    "description": "A mysterious Hollywood stuntman and mechanic who moonlights as a getaway driver finds himself in trouble when he helps out his neighbor. Pulsing with synthwave rhythms and brutal chivalry."
+  },
+  {
+    "id": "movie_en_04",
+    "title": "Her",
+    "original_title": "Her",
+    "director": "Spike Jonze",
+    "language": "English",
+    "year": 2013,
+    "genres": [
+      "Sci-Fi",
+      "Romantic Drama",
+      "Indie"
+    ],
+    "mood_profile": [
+      "Dreamy",
+      "Melancholic",
+      "Romantic",
+      "Peaceful"
+    ],
+    "rating": 8.0,
+    "themes": [
+      "human-ai intimacy",
+      "solitude",
+      "futuristic pastel aesthetics",
+      "heartbreak",
+      "consciousness"
+    ],
+    "description": "In a near-future Los Angeles, a lonely writer develops an unlikely relationship with an operating system designed to meet his every need. A poignant reflection on vulnerability."
+  },
+  {
+    "id": "movie_en_05",
+    "title": "Inception",
+    "original_title": "Inception",
+    "director": "Christopher Nolan",
+    "language": "English",
+    "year": 2010,
+    "genres": [
+      "Sci-Fi",
+      "Heist",
+      "Action",
+      "Psychological"
+    ],
+    "mood_profile": [
+      "Intense",
+      "Mysterious",
+      "Energetic"
+    ],
+    "rating": 8.8,
+    "themes": [
+      "dream architecture",
+      "subconscious guilt",
+      "heists",
+      "reality vs illusion",
+      "memory"
+    ],
+    "description": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O."
+  },
+  {
+    "id": "movie_en_06",
+    "title": "Eternal Sunshine of the Spotless Mind",
+    "original_title": "Eternal Sunshine of the Spotless Mind",
+    "director": "Michel Gondry",
+    "language": "English",
+    "year": 2004,
+    "genres": [
+      "Romance",
+      "Sci-Fi",
+      "Surreal Drama"
+    ],
+    "mood_profile": [
+      "Melancholic",
+      "Romantic",
+      "Dreamy",
+      "Nostalgic"
+    ],
+    "rating": 8.3,
+    "themes": [
+      "memory erasure",
+      "destined love",
+      "heartbreak",
+      "surreal dreams",
+      "flawed romance"
+    ],
+    "description": "When their relationship turns sour, a couple undergoes a medical procedure to have each other erased from their memories, only to rediscover their connection inside fading memories."
+  },
+  {
+    "id": "movie_en_07",
+    "title": "The Dark Knight",
+    "original_title": "The Dark Knight",
+    "director": "Christopher Nolan",
+    "language": "English",
+    "year": 2008,
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller",
+      "Psychological"
+    ],
+    "mood_profile": [
+      "Dark",
+      "Intense",
+      "Mysterious"
+    ],
+    "rating": 9.0,
+    "themes": [
+      "chaos vs order",
+      "moral corruption",
+      "sacrifice",
+      "urban warfare",
+      "vigilantism"
+    ],
+    "description": "When the menace known as the Joker wreaks havoc and chaos on Gotham City, Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice."
+  },
+  {
+    "id": "movie_en_08",
+    "title": "La La Land",
+    "original_title": "La La Land",
+    "director": "Damien Chazelle",
+    "language": "English",
+    "year": 2016,
+    "genres": [
+      "Musical",
+      "Romantic Drama",
+      "Comedy"
+    ],
+    "mood_profile": [
+      "Romantic",
+      "Nostalgic",
+      "Dreamy",
+      "Hopeful"
+    ],
+    "rating": 8.0,
+    "themes": [
+      "jazz",
+      "hollywood dreams",
+      "bittersweet love",
+      "passion vs compromise",
+      "color palette"
+    ],
+    "description": "While navigating their careers in Los Angeles, a pianist and an actress fall in love while attempting to reconcile their aspirations for the future."
+  },
+  {
+    "id": "movie_en_09",
+    "title": "Arrival",
+    "original_title": "Arrival",
+    "director": "Denis Villeneuve",
+    "language": "English",
+    "year": 2016,
+    "genres": [
+      "Sci-Fi",
+      "Drama",
+      "Mystery"
+    ],
+    "mood_profile": [
+      "Mysterious",
+      "Peaceful",
+      "Melancholic",
+      "Hopeful"
+    ],
+    "rating": 7.9,
+    "themes": [
+      "linguistics",
+      "non-linear time",
+      "first contact",
+      "maternal love",
+      "global unity"
+    ],
+    "description": "A linguist works with the military to communicate with alien lifeforms after mysterious spacecraft appear around the world."
+  },
+  {
+    "id": "movie_en_10",
+    "title": "Mad Max: Fury Road",
+    "original_title": "Mad Max: Fury Road",
+    "director": "George Miller",
+    "language": "English",
+    "year": 2015,
+    "genres": [
+      "Action",
+      "Post-Apocalyptic",
+      "Sci-Fi"
+    ],
+    "mood_profile": [
+      "Energetic",
+      "Intense",
+      "Dark"
+    ],
+    "rating": 8.1,
+    "themes": [
+      "high-octane survival",
+      "rebellion",
+      "wasteland",
+      "flame-throwing guitars",
+      "freedom"
+    ],
+    "description": "In a post-apocalyptic wasteland, a woman rebels against a tyrannical ruler in search for her homeland with the aid of a group of female prisoners and a psychotic drifter."
+  },
+  {
+    "id": "movie_en_11",
+    "title": "Whiplash",
+    "original_title": "Whiplash",
+    "director": "Damien Chazelle",
+    "language": "English",
+    "year": 2014,
+    "genres": [
+      "Drama",
+      "Music",
+      "Psychological"
+    ],
+    "mood_profile": [
+      "Intense",
+      "Energetic",
+      "Dark"
+    ],
+    "rating": 8.5,
+    "themes": [
+      "jazz drumming",
+      "obsession",
+      "artistic greatness",
+      "mentorship abuse",
+      "perfection"
+    ],
+    "description": "A promising young drummer enrolls at a cut-throat music conservatory where his dreams of greatness are mentored by an instructor who will stop at nothing to realize a student's potential."
+  },
+  {
+    "id": "movie_en_12",
+    "title": "Dune: Part Two",
+    "original_title": "Dune: Part Two",
+    "director": "Denis Villeneuve",
+    "language": "English",
+    "year": 2024,
+    "genres": [
+      "Sci-Fi",
+      "Epic",
+      "Adventure"
+    ],
+    "mood_profile": [
+      "Intense",
+      "Mysterious",
+      "Dark",
+      "Hopeful"
+    ],
+    "rating": 8.6,
+    "themes": [
+      "desert empire",
+      "prophecy",
+      "messiah myth",
+      "revenge",
+      "epic warfare"
+    ],
+    "description": "Paul Atreides unites with Chani and the Fremen while seeking revenge against the conspirators who destroyed his family."
+  },
+  {
+    "id": "movie_hi_01",
+    "title": "Rockstar",
+    "original_title": "रॉकस्टार",
+    "director": "Imtiaz Ali",
+    "language": "Hindi",
+    "year": 2011,
+    "genres": [
+      "Musical Drama",
+      "Romantic Drama",
+      "Sufi"
+    ],
+    "mood_profile": [
+      "Intense",
+      "Melancholic",
+      "Romantic",
+      "Dark"
+    ],
+    "rating": 7.7,
+    "themes": [
+      "sufi rock",
+      "artistic torment",
+      "consuming love",
+      "self-destruction",
+      "spiritual ache"
+    ],
+    "description": "Janardhan Jakhar chases his dream of becoming a rock star; through heartbreaking grief and passionate romance, he finds transcendent musical genius at tragic personal cost."
+  },
+  {
+    "id": "movie_hi_02",
+    "title": "Tamasha",
+    "original_title": "तमाशा",
+    "director": "Imtiaz Ali",
+    "language": "Hindi",
+    "year": 2015,
+    "genres": [
+      "Psychological Drama",
+      "Romance",
+      "Indie"
+    ],
+    "mood_profile": [
+      "Melancholic",
+      "Hopeful",
+      "Dreamy",
+      "Romantic"
+    ],
+    "rating": 7.4,
+    "themes": [
+      "existential identity",
+      "corporate monotony",
+      "storytelling",
+      "finding oneself",
+      "corsica"
+    ],
+    "description": "Ved struggles with inner conflict between societal expectations of corporate mediocrity and his true soul as an imaginative theatrical storyteller, guided by love."
+  },
+  {
+    "id": "movie_hi_03",
+    "title": "Gully Boy",
+    "original_title": "गली बॉय",
+    "director": "Zoya Akhtar",
+    "language": "Hindi",
+    "year": 2019,
+    "genres": [
+      "Musical Drama",
+      "Hip-Hop",
+      "Coming of Age"
+    ],
+    "mood_profile": [
+      "Energetic",
+      "Hopeful",
+      "Intense"
+    ],
+    "rating": 7.9,
+    "themes": [
+      "underground rap",
+      "dharavi streets",
+      "defiance",
+      "class barriers",
+      "self-belief"
+    ],
+    "description": "A coming-of-age story based on the lives of street rappers in Mumbai, discovering voice, poetry, and glory amidst adversity."
+  },
+  {
+    "id": "movie_hi_04",
+    "title": "Andhadhun",
+    "original_title": "अंधाधुन",
+    "director": "Sriram Raghavan",
+    "language": "Hindi",
+    "year": 2018,
+    "genres": [
+      "Black Comedy",
+      "Thriller",
+      "Neo-Noir",
+      "Crime"
+    ],
+    "mood_profile": [
+      "Mysterious",
+      "Dark",
+      "Energetic"
+    ],
+    "rating": 8.2,
+    "themes": [
+      "piano artistry",
+      "deception",
+      "murder cover-up",
+      "cynical twists",
+      "pune noir"
+    ],
+    "description": "A series of mysterious events change the life of a blind pianist, who now must report a murder that he never actually saw, spiraling into lethal comic noir."
+  },
+  {
+    "id": "movie_hi_05",
+    "title": "Tumbbad",
+    "original_title": "तुम्बाड",
+    "director": "Rahi Anil Barve",
+    "language": "Hindi",
+    "year": 2018,
+    "genres": [
+      "Folk Horror",
+      "Dark Fantasy",
+      "Period Drama"
+    ],
+    "mood_profile": [
+      "Dark",
+      "Mysterious",
+      "Intense"
+    ],
+    "rating": 8.2,
+    "themes": [
+      "mythological curse",
+      "insatiable greed",
+      "perpetual rain",
+      "ancestral sins",
+      "monsters"
+    ],
+    "description": "A mythological story about a goddess who created the entire universe and a cursed son whose gold brings doom. Atmospheric rain-soaked Maharashtrian gothic masterpiece."
+  },
+  {
+    "id": "movie_hi_06",
+    "title": "Yeh Jawaani Hai Deewani",
+    "original_title": "ये जवानी है दीवानी",
+    "director": "Ayan Mukerji",
+    "language": "Hindi",
+    "year": 2013,
+    "genres": [
+      "Romance",
+      "Adventure",
+      "Coming of Age"
+    ],
+    "mood_profile": [
+      "Nostalgic",
+      "Romantic",
+      "Energetic",
+      "Hopeful"
+    ],
+    "rating": 7.2,
+    "themes": [
+      "wanderlust",
+      "friendship bond",
+      "manali snow",
+      "time passing",
+      "balancing ambitions"
+    ],
+    "description": "Kabir and Naina bond during a trekking trip, but drift apart as career and wanderlust clash with companionship, reuniting years later at an opulent Udaipur wedding."
+  },
+  {
+    "id": "movie_hi_07",
+    "title": "Udaan",
+    "original_title": "उड़ान",
+    "director": "Vikramaditya Motwane",
+    "language": "Hindi",
+    "year": 2010,
+    "genres": [
+      "Drama",
+      "Coming of Age",
+      "Indie"
+    ],
+    "mood_profile": [
+      "Melancholic",
+      "Hopeful",
+      "Intense"
+    ],
+    "rating": 8.1,
+    "themes": [
+      "poetry",
+      "strict father",
+      "industrial jamshedpur",
+      "freedom",
+      "brotherhood"
+    ],
+    "description": "Expelled from school, a boy returns home to a strict authoritarian father in an industrial town, fighting for his dream of becoming a poet."
+  },
+  {
+    "id": "movie_hi_08",
+    "title": "Zindagi Na Milegi Dobara",
+    "original_title": "ज़िंदगी ना मिलेगी दोबारा",
+    "director": "Zoya Akhtar",
+    "language": "Hindi",
+    "year": 2011,
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "mood_profile": [
+      "Hopeful",
+      "Peaceful",
+      "Energetic",
+      "Nostalgic"
+    ],
+    "rating": 8.2,
+    "themes": [
+      "spain road trip",
+      "overcoming fear",
+      "living in the moment",
+      "friendship",
+      "deep-sea diving"
+    ],
+    "description": "Three friends embark on a bachelor road trip in Spain, each facing their deepest subconscious fears through extreme adventure and soulful poetry."
+  },
+  {
+    "id": "movie_hi_09",
+    "title": "Dil Chahta Hai",
+    "original_title": "दिल चाहता है",
+    "director": "Farhan Akhtar",
+    "language": "Hindi",
+    "year": 2001,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "mood_profile": [
+      "Nostalgic",
+      "Romantic",
+      "Peaceful"
+    ],
+    "rating": 8.1,
+    "themes": [
+      "urban youth",
+      "goa memories",
+      "unspoken bonds",
+      "maturity",
+      "modern relationships"
+    ],
+    "description": "Three inseparable childhood friends navigate post-college adulthood and romantic attachments, testing the durability of their lifelong connection."
+  },
+  {
+    "id": "movie_hi_10",
+    "title": "Gangs of Wasseypur",
+    "original_title": "गैंग्स ऑफ वासेपुर",
+    "director": "Anurag Kashyap",
+    "language": "Hindi",
+    "year": 2012,
+    "genres": [
+      "Crime",
+      "Epic Drama",
+      "Action"
+    ],
+    "mood_profile": [
+      "Dark",
+      "Intense",
+      "Energetic"
+    ],
+    "rating": 8.2,
+    "themes": [
+      "coal mafia",
+      "generational revenge",
+      "indie folk soundtrack",
+      "raw violence",
+      "cinematic homage"
+    ],
+    "description": "A clash between Sultan and Shahid Khan leads to the expulsion of Khan from Wasseypur, sparking a deadly multigenerational blood feud spanning six decades."
+  },
+  {
+    "id": "movie_hi_11",
+    "title": "Barfi!",
+    "original_title": "बर्फी!",
+    "director": "Anurag Basu",
+    "language": "Hindi",
+    "year": 2012,
+    "genres": [
+      "Romantic Comedy",
+      "Drama",
+      "Chaplinesque"
+    ],
+    "mood_profile": [
+      "Dreamy",
+      "Romantic",
+      "Peaceful",
+      "Nostalgic"
+    ],
+    "rating": 8.1,
+    "themes": [
+      "darjeeling mist",
+      "silent comedy",
+      "pure love",
+      "autism and speech impairment",
+      "whimsical warmth"
+    ],
+    "description": "Set in the 1970s in misty Darjeeling, a mute and deaf boy forms a tender bond with two different women, painting life in rich visual melodies."
+  },
+  {
+    "id": "movie_hi_12",
+    "title": "Lootera",
+    "original_title": "लुटेरा",
+    "director": "Vikramaditya Motwane",
+    "language": "Hindi",
+    "year": 2013,
+    "genres": [
+      "Period Romance",
+      "Drama",
+      "Melodrama"
+    ],
+    "mood_profile": [
+      "Melancholic",
+      "Romantic",
+      "Nostalgic",
+      "Peaceful"
+    ],
+    "rating": 7.4,
+    "themes": [
+      "snow-capped dalhousie",
+      "o henry leaf story",
+      "archaeologist thief",
+      "tragedy",
+      "painting"
+    ],
+    "description": "In 1953 Bengal, an aristocratic daughter falls for a visiting archaeologist who hides a dark double identity, culminating in a poignant winter redemption."
+  }
+]

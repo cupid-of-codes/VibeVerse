@@ -1,0 +1,1004 @@
+[
+  {
+    "id": "song_en_01",
+    "title": "Midnight City",
+    "original_title": "Midnight City",
+    "artist": "M83",
+    "album": "Hurry Up, We're Dreaming",
+    "language": "English",
+    "year": 2011,
+    "genres": [
+      "Synthpop",
+      "Electronic",
+      "Indie Rock"
+    ],
+    "mood_tags": [
+      "Dreamy",
+      "Energetic",
+      "Nostalgic"
+    ],
+    "audio_features": {
+      "tempo": 105,
+      "energy": 0.78,
+      "valence": 0.45,
+      "acousticness": 0.02,
+      "danceability": 0.52
+    },
+    "description": "Euphoric soaring synth lines, pulsing neon retro-futurism, nocturnal cityscapes, escaping reality.",
+    "themes": [
+      "escapism",
+      "night life",
+      "urban neon",
+      "youth",
+      "retro-future"
+    ]
+  },
+  {
+    "id": "song_en_02",
+    "title": "Starboy",
+    "original_title": "Starboy",
+    "artist": "The Weeknd ft. Daft Punk",
+    "album": "Starboy",
+    "language": "English",
+    "year": 2016,
+    "genres": [
+      "R&B",
+      "Electropop",
+      "Synthwave"
+    ],
+    "mood_tags": [
+      "Dark",
+      "Energetic",
+      "Mysterious"
+    ],
+    "audio_features": {
+      "tempo": 186,
+      "energy": 0.82,
+      "valence": 0.48,
+      "acousticness": 0.14,
+      "danceability": 0.68
+    },
+    "description": "Dark electropop rhythm, brooding swagger, neon shadows, fame, and fast-paced thrill.",
+    "themes": [
+      "luxury",
+      "darkness",
+      "celebrity",
+      "fast cars",
+      "metamorphosis"
+    ]
+  },
+  {
+    "id": "song_en_03",
+    "title": "Holocene",
+    "original_title": "Holocene",
+    "artist": "Bon Iver",
+    "album": "Bon Iver",
+    "language": "English",
+    "year": 2011,
+    "genres": [
+      "Indie Folk",
+      "Acoustic",
+      "Ambient"
+    ],
+    "mood_tags": [
+      "Melancholic",
+      "Peaceful",
+      "Dreamy"
+    ],
+    "audio_features": {
+      "tempo": 74,
+      "energy": 0.35,
+      "valence": 0.22,
+      "acousticness": 0.88,
+      "danceability": 0.38
+    },
+    "description": "Fragile acoustic fingerpicking, vast glacial landscapes, existential introspection, humility, emotional beauty.",
+    "themes": [
+      "nature",
+      "existentialism",
+      "introspection",
+      "solitude",
+      "epiphany"
+    ]
+  },
+  {
+    "id": "song_en_04",
+    "title": "Blinding Lights",
+    "original_title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "album": "After Hours",
+    "language": "English",
+    "year": 2019,
+    "genres": [
+      "Synthwave",
+      "80s Pop",
+      "Dance-Pop"
+    ],
+    "mood_tags": [
+      "Energetic",
+      "Nostalgic",
+      "Romantic"
+    ],
+    "audio_features": {
+      "tempo": 171,
+      "energy": 0.88,
+      "valence": 0.62,
+      "acousticness": 0.01,
+      "danceability": 0.7
+    },
+    "description": "High-octane 80s synth pulse, romantic yearning under midnight city lights, breathless momentum.",
+    "themes": [
+      "night driving",
+      "passion",
+      "longing",
+      "neon lights",
+      "speed"
+    ]
+  },
+  {
+    "id": "song_en_05",
+    "title": "Video Games",
+    "original_title": "Video Games",
+    "artist": "Lana Del Rey",
+    "album": "Born to Die",
+    "language": "English",
+    "year": 2011,
+    "genres": [
+      "Baroque Pop",
+      "Dream Pop",
+      "Indie Pop"
+    ],
+    "mood_tags": [
+      "Romantic",
+      "Melancholic",
+      "Nostalgic"
+    ],
+    "audio_features": {
+      "tempo": 123,
+      "energy": 0.32,
+      "valence": 0.18,
+      "acousticness": 0.79,
+      "danceability": 0.42
+    },
+    "description": "Orchestral harp sweeps, vintage Hollywood romance, cinematic tragedy, timeless devotion.",
+    "themes": [
+      "vintage romance",
+      "melancholy",
+      "fatalism",
+      "americana",
+      "devotion"
+    ]
+  },
+  {
+    "id": "song_en_06",
+    "title": "Resonance",
+    "original_title": "Resonance",
+    "artist": "HOME",
+    "album": "Odyssey",
+    "language": "English",
+    "year": 2014,
+    "genres": [
+      "Chillwave",
+      "Synthwave",
+      "Vaporwave"
+    ],
+    "mood_tags": [
+      "Nostalgic",
+      "Peaceful",
+      "Dreamy"
+    ],
+    "audio_features": {
+      "tempo": 85,
+      "energy": 0.54,
+      "valence": 0.55,
+      "acousticness": 0.28,
+      "danceability": 0.6
+    },
+    "description": "Analog cassette warmth, golden hour horizon, timeless synth melodies, retro chill vibes.",
+    "themes": [
+      "retro memory",
+      "sunset",
+      "nostalgia",
+      "calm",
+      "timeless journey"
+    ]
+  },
+  {
+    "id": "song_en_07",
+    "title": "Way Down We Go",
+    "original_title": "Way Down We Go",
+    "artist": "KALEO",
+    "album": "A/B",
+    "language": "English",
+    "year": 2016,
+    "genres": [
+      "Blues Rock",
+      "Indie Rock",
+      "Soul"
+    ],
+    "mood_tags": [
+      "Dark",
+      "Intense",
+      "Mysterious"
+    ],
+    "audio_features": {
+      "tempo": 82,
+      "energy": 0.68,
+      "valence": 0.31,
+      "acousticness": 0.52,
+      "danceability": 0.46
+    },
+    "description": "Raw gravelly blues vocals, brooding reckoning, thunderous drums, dark cinematic tension.",
+    "themes": [
+      "destiny",
+      "downfall",
+      "judgment",
+      "grit",
+      "defiance"
+    ]
+  },
+  {
+    "id": "song_en_08",
+    "title": "Space Song",
+    "original_title": "Space Song",
+    "artist": "Beach House",
+    "album": "Depression Cherry",
+    "language": "English",
+    "year": 2015,
+    "genres": [
+      "Dream Pop",
+      "Shoegaze",
+      "Indie Pop"
+    ],
+    "mood_tags": [
+      "Dreamy",
+      "Melancholic",
+      "Hopeful"
+    ],
+    "audio_features": {
+      "tempo": 147,
+      "energy": 0.42,
+      "valence": 0.28,
+      "acousticness": 0.61,
+      "danceability": 0.49
+    },
+    "description": "Hypnotic slide guitar, floating cosmic vocals, weightless heartbreak, soothing ethereal warmth.",
+    "themes": [
+      "cosmic solitude",
+      "comfort",
+      "fragility",
+      "ethereal space",
+      "healing"
+    ]
+  },
+  {
+    "id": "song_en_09",
+    "title": "Time",
+    "original_title": "Time",
+    "artist": "Hans Zimmer",
+    "album": "Inception (OST)",
+    "language": "English",
+    "year": 2010,
+    "genres": [
+      "Cinematic Orchestral",
+      "Soundtrack",
+      "Ambient"
+    ],
+    "mood_tags": [
+      "Hopeful",
+      "Intense",
+      "Peaceful"
+    ],
+    "audio_features": {
+      "tempo": 60,
+      "energy": 0.55,
+      "valence": 0.15,
+      "acousticness": 0.85,
+      "danceability": 0.18
+    },
+    "description": "Grand crescendos of piano and brass, profound sense of destiny, temporal infinity, catharsis.",
+    "themes": [
+      "destiny",
+      "dreams",
+      "transcendence",
+      "eternity",
+      "emotional climax"
+    ]
+  },
+  {
+    "id": "song_en_10",
+    "title": "Radioactive",
+    "original_title": "Radioactive",
+    "artist": "Imagine Dragons",
+    "album": "Night Visions",
+    "language": "English",
+    "year": 2012,
+    "genres": [
+      "Alternative Rock",
+      "Electronic Rock"
+    ],
+    "mood_tags": [
+      "Intense",
+      "Energetic",
+      "Dark"
+    ],
+    "audio_features": {
+      "tempo": 136,
+      "energy": 0.89,
+      "valence": 0.42,
+      "acousticness": 0.08,
+      "danceability": 0.58
+    },
+    "description": "Heavy post-apocalyptic bass drops, soaring anthemic chant, rebellion, dystopian uprising.",
+    "themes": [
+      "revolution",
+      "awakening",
+      "apocalypse",
+      "power",
+      "resilience"
+    ]
+  },
+  {
+    "id": "song_en_11",
+    "title": "Fix You",
+    "original_title": "Fix You",
+    "artist": "Coldplay",
+    "album": "X&Y",
+    "language": "English",
+    "year": 2005,
+    "genres": [
+      "Post-Britpop",
+      "Alternative Rock"
+    ],
+    "mood_tags": [
+      "Hopeful",
+      "Melancholic",
+      "Romantic"
+    ],
+    "audio_features": {
+      "tempo": 138,
+      "energy": 0.45,
+      "valence": 0.32,
+      "acousticness": 0.65,
+      "danceability": 0.35
+    },
+    "description": "Solemn church organ transitioning into soaring guitar anthems of comfort, guiding light through darkness.",
+    "themes": [
+      "grief",
+      "comfort",
+      "redemption",
+      "love",
+      "hope"
+    ]
+  },
+  {
+    "id": "song_en_12",
+    "title": "Lose Yourself",
+    "original_title": "Lose Yourself",
+    "artist": "Eminem",
+    "album": "8 Mile (OST)",
+    "language": "English",
+    "year": 2002,
+    "genres": [
+      "Hip-Hop",
+      "Hardcore Rap"
+    ],
+    "mood_tags": [
+      "Energetic",
+      "Intense",
+      "Hopeful"
+    ],
+    "audio_features": {
+      "tempo": 171,
+      "energy": 0.91,
+      "valence": 0.53,
+      "acousticness": 0.03,
+      "danceability": 0.72
+    },
+    "description": "Relentless driving bass, iconic piano riffs, pure determination, capturing life-defining moments.",
+    "themes": [
+      "grit",
+      "perseverance",
+      "opportunity",
+      "hunger",
+      "triumph"
+    ]
+  },
+  {
+    "id": "song_en_13",
+    "title": "Clair de Lune",
+    "original_title": "Clair de Lune",
+    "artist": "Claude Debussy",
+    "album": "Suite Bergamasque",
+    "language": "English",
+    "year": 1905,
+    "genres": [
+      "Classical",
+      "Impressionist",
+      "Piano"
+    ],
+    "mood_tags": [
+      "Peaceful",
+      "Dreamy",
+      "Romantic"
+    ],
+    "audio_features": {
+      "tempo": 55,
+      "energy": 0.12,
+      "valence": 0.25,
+      "acousticness": 0.99,
+      "danceability": 0.21
+    },
+    "description": "Lyrical piano impressionism, moonlight over tranquil water, stillness of the soul.",
+    "themes": [
+      "moonlight",
+      "peace",
+      "serenity",
+      "contemplation",
+      "elegance"
+    ]
+  },
+  {
+    "id": "song_en_14",
+    "title": "Numb",
+    "original_title": "Numb",
+    "artist": "Linkin Park",
+    "album": "Meteora",
+    "language": "English",
+    "year": 2003,
+    "genres": [
+      "Nu Metal",
+      "Alternative Rock"
+    ],
+    "mood_tags": [
+      "Dark",
+      "Intense",
+      "Melancholic"
+    ],
+    "audio_features": {
+      "tempo": 110,
+      "energy": 0.86,
+      "valence": 0.37,
+      "acousticness": 0.05,
+      "danceability": 0.52
+    },
+    "description": "Angst-fueled industrial synths and crushing guitars, breaking free from suffocating expectations.",
+    "themes": [
+      "identity",
+      "pressure",
+      "alienation",
+      "rebellion",
+      "authenticity"
+    ]
+  },
+  {
+    "id": "song_en_15",
+    "title": "Viva La Vida",
+    "original_title": "Viva La Vida",
+    "artist": "Coldplay",
+    "album": "Viva la Vida or Death and All His Friends",
+    "language": "English",
+    "year": 2008,
+    "genres": [
+      "Baroque Pop",
+      "Art Pop",
+      "Alternative Rock"
+    ],
+    "mood_tags": [
+      "Hopeful",
+      "Nostalgic",
+      "Energetic"
+    ],
+    "audio_features": {
+      "tempo": 138,
+      "energy": 0.72,
+      "valence": 0.65,
+      "acousticness": 0.11,
+      "danceability": 0.56
+    },
+    "description": "Sweeping orchestral string quartet, historical grandeur, fallen kings, revolution, and vibrant celebration.",
+    "themes": [
+      "history",
+      "downfall",
+      "triumph",
+      "legacy",
+      "destiny"
+    ]
+  },
+  {
+    "id": "song_hi_01",
+    "title": "Tum Hi Ho",
+    "original_title": "तुम ही हो",
+    "artist": "Arijit Singh",
+    "album": "Aashiqui 2",
+    "language": "Hindi",
+    "year": 2013,
+    "genres": [
+      "Bollywood",
+      "Romantic Ballad",
+      "Sufi Pop"
+    ],
+    "mood_tags": [
+      "Romantic",
+      "Melancholic",
+      "Intense"
+    ],
+    "audio_features": {
+      "tempo": 94,
+      "energy": 0.58,
+      "valence": 0.28,
+      "acousticness": 0.64,
+      "danceability": 0.48
+    },
+    "description": "Soul-stirring piano ballad, passionate devotion, rainy romantic tragedy, unconditional love.",
+    "themes": [
+      "devotion",
+      "heartbreak",
+      "soulmate",
+      "sacrifice",
+      "rain"
+    ]
+  },
+  {
+    "id": "song_hi_02",
+    "title": "Kun Faya Kun",
+    "original_title": "कुन फ़या कुन",
+    "artist": "A.R. Rahman, Javed Ali, Mohit Chauhan",
+    "album": "Rockstar",
+    "language": "Hindi",
+    "year": 2011,
+    "genres": [
+      "Sufi",
+      "Spiritual",
+      "Qawwali"
+    ],
+    "mood_tags": [
+      "Peaceful",
+      "Dreamy",
+      "Hopeful"
+    ],
+    "audio_features": {
+      "tempo": 78,
+      "energy": 0.44,
+      "valence": 0.41,
+      "acousticness": 0.75,
+      "danceability": 0.35
+    },
+    "description": "Dargah acoustic serenity, transcendent divine harmony, healing wounds of the broken soul.",
+    "themes": [
+      "spirituality",
+      "healing",
+      "divine surrender",
+      "peace",
+      "grace"
+    ]
+  },
+  {
+    "id": "song_hi_03",
+    "title": "Kabira",
+    "original_title": "कबीरा",
+    "artist": "Tochi Raina, Rekha Bhardwaj",
+    "album": "Yeh Jawaani Hai Deewani",
+    "language": "Hindi",
+    "year": 2013,
+    "genres": [
+      "Folk Fusion",
+      "Indie Bollywood",
+      "Acoustic"
+    ],
+    "mood_tags": [
+      "Nostalgic",
+      "Melancholic",
+      "Peaceful"
+    ],
+    "audio_features": {
+      "tempo": 84,
+      "energy": 0.49,
+      "valence": 0.58,
+      "acousticness": 0.72,
+      "danceability": 0.61
+    },
+    "description": "Rustic Punjabi and Hindi folk instruments, wanderlust, philosophical solitude, longing for roots.",
+    "themes": [
+      "wanderlust",
+      "nostalgia",
+      "self-discovery",
+      "family",
+      "letting go"
+    ]
+  },
+  {
+    "id": "song_hi_04",
+    "title": "Channa Mereya",
+    "original_title": "चन्ना मेरेया",
+    "artist": "Arijit Singh",
+    "album": "Ae Dil Hai Mushkil",
+    "language": "Hindi",
+    "year": 2016,
+    "genres": [
+      "Sufi Ballad",
+      "Bollywood",
+      "Acoustic"
+    ],
+    "mood_tags": [
+      "Melancholic",
+      "Romantic",
+      "Intense"
+    ],
+    "audio_features": {
+      "tempo": 90,
+      "energy": 0.62,
+      "valence": 0.25,
+      "acousticness": 0.58,
+      "danceability": 0.42
+    },
+    "description": "Unrequited love, wedding parting sorrow, raw vocal anguish, poetic blessing to beloved.",
+    "themes": [
+      "unrequited love",
+      "heartbreak",
+      "farewell",
+      "longing",
+      "sorrow"
+    ]
+  },
+  {
+    "id": "song_hi_05",
+    "title": "Apna Time Aayega",
+    "original_title": "अपना टाइम आएगा",
+    "artist": "Ranveer Singh, DIVINE",
+    "album": "Gully Boy",
+    "language": "Hindi",
+    "year": 2019,
+    "genres": [
+      "Desi Hip-Hop",
+      "Rap",
+      "Street Beats"
+    ],
+    "mood_tags": [
+      "Energetic",
+      "Intense",
+      "Hopeful"
+    ],
+    "audio_features": {
+      "tempo": 96,
+      "energy": 0.92,
+      "valence": 0.68,
+      "acousticness": 0.05,
+      "danceability": 0.82
+    },
+    "description": "Mumbai underground street rap, fiery defiance, breaking socioeconomic shackles, unstoppable hustle.",
+    "themes": [
+      "hustle",
+      "rebellion",
+      "street culture",
+      "triumph",
+      "ambition"
+    ]
+  },
+  {
+    "id": "song_hi_06",
+    "title": "Agar Tum Saath Ho",
+    "original_title": "अगर तुम साथ हो",
+    "artist": "Alka Yagnik, Arijit Singh",
+    "album": "Tamasha",
+    "language": "Hindi",
+    "year": 2015,
+    "genres": [
+      "Bollywood",
+      "Romantic Ballad",
+      "Sentimental"
+    ],
+    "mood_tags": [
+      "Melancholic",
+      "Romantic",
+      "Intense"
+    ],
+    "audio_features": {
+      "tempo": 122,
+      "energy": 0.54,
+      "valence": 0.33,
+      "acousticness": 0.67,
+      "danceability": 0.55
+    },
+    "description": "Emotional breakdown between lovers in a cafe, conflicting identities, desperate longing for solace.",
+    "themes": [
+      "identity crisis",
+      "existential ache",
+      "pleading love",
+      "separation"
+    ]
+  },
+  {
+    "id": "song_hi_07",
+    "title": "Iktara",
+    "original_title": "इकतारा",
+    "artist": "Kavita Seth, Amitabh Bhattacharya",
+    "album": "Wake Up Sid",
+    "language": "Hindi",
+    "year": 2009,
+    "genres": [
+      "Sufi Indie",
+      "Acoustic Pop"
+    ],
+    "mood_tags": [
+      "Dreamy",
+      "Romantic",
+      "Peaceful"
+    ],
+    "audio_features": {
+      "tempo": 102,
+      "energy": 0.42,
+      "valence": 0.62,
+      "acousticness": 0.81,
+      "danceability": 0.58
+    },
+    "description": "Gentle strumming, Mumbai monsoon breeze, dawn awakening, tender blossoming romance.",
+    "themes": [
+      "monsoon",
+      "new beginnings",
+      "gentle love",
+      "urban daydreams"
+    ]
+  },
+  {
+    "id": "song_hi_08",
+    "title": "Pasoori",
+    "original_title": "पसूरी",
+    "artist": "Ali Sethi, Shae Gill",
+    "album": "Coke Studio Season 14",
+    "language": "Hindi",
+    "year": 2022,
+    "genres": [
+      "Desi Indie",
+      "Folk Pop",
+      "World Music"
+    ],
+    "mood_tags": [
+      "Energetic",
+      "Nostalgic",
+      "Romantic"
+    ],
+    "audio_features": {
+      "tempo": 92,
+      "energy": 0.74,
+      "valence": 0.76,
+      "acousticness": 0.32,
+      "danceability": 0.78
+    },
+    "description": "Infectious Punjabi & Hindustani classical fusion, overcoming barriers, colorful poetic rebellion.",
+    "themes": [
+      "forbidden love",
+      "celebration",
+      "cross-border warmth",
+      "dance"
+    ]
+  },
+  {
+    "id": "song_hi_09",
+    "title": "Kesariya",
+    "original_title": "केसरिया",
+    "artist": "Arijit Singh",
+    "album": "Brahmastra",
+    "language": "Hindi",
+    "year": 2022,
+    "genres": [
+      "Bollywood",
+      "Romantic Pop"
+    ],
+    "mood_tags": [
+      "Romantic",
+      "Hopeful",
+      "Energetic"
+    ],
+    "audio_features": {
+      "tempo": 108,
+      "energy": 0.78,
+      "valence": 0.72,
+      "acousticness": 0.38,
+      "danceability": 0.64
+    },
+    "description": "Saffron-hued romance across Varanasi ghats, glowing love, soaring upbeat celebration.",
+    "themes": [
+      "destined love",
+      "warmth",
+      "devotion",
+      "varanasi",
+      "joy"
+    ]
+  },
+  {
+    "id": "song_hi_10",
+    "title": "Kahani Suno 2.0",
+    "original_title": "कहानी सुनो",
+    "artist": "Kaifi Khalil",
+    "album": "Kahani Suno",
+    "language": "Hindi",
+    "year": 2022,
+    "genres": [
+      "Balochi Folk Pop",
+      "Acoustic Ghazal",
+      "Indie"
+    ],
+    "mood_tags": [
+      "Melancholic",
+      "Romantic",
+      "Dreamy"
+    ],
+    "audio_features": {
+      "tempo": 80,
+      "energy": 0.34,
+      "valence": 0.24,
+      "acousticness": 0.89,
+      "danceability": 0.44
+    },
+    "description": "Minimalist classical acoustic chords, sincere confession of tragic love, timeless poetry.",
+    "themes": [
+      "tragic romance",
+      "confession",
+      "nostalgia",
+      "heartache"
+    ]
+  },
+  {
+    "id": "song_hi_11",
+    "title": "Ghoomar",
+    "original_title": "घूमर",
+    "artist": "Shreya Ghoshal, Swaroop Khan",
+    "album": "Padmaavat",
+    "language": "Hindi",
+    "year": 2018,
+    "genres": [
+      "Rajasthani Folk",
+      "Classical Indian",
+      "Grand Orchestral"
+    ],
+    "mood_tags": [
+      "Energetic",
+      "Intense",
+      "Nostalgic"
+    ],
+    "audio_features": {
+      "tempo": 128,
+      "energy": 0.85,
+      "valence": 0.68,
+      "acousticness": 0.22,
+      "danceability": 0.66
+    },
+    "description": "Regal Rajput dholak rhythms, whirling palace celebrations, honor and epic bravery.",
+    "themes": [
+      "royalty",
+      "tradition",
+      "honor",
+      "festivity",
+      "courage"
+    ]
+  },
+  {
+    "id": "song_hi_12",
+    "title": "Bulleya",
+    "original_title": "बुल्लेया",
+    "artist": "Amit Mishra, Shilpa Rao",
+    "album": "Ae Dil Hai Mushkil",
+    "language": "Hindi",
+    "year": 2016,
+    "genres": [
+      "Sufi Rock",
+      "Alternative Rock"
+    ],
+    "mood_tags": [
+      "Intense",
+      "Dark",
+      "Romantic"
+    ],
+    "audio_features": {
+      "tempo": 126,
+      "energy": 0.84,
+      "valence": 0.44,
+      "acousticness": 0.12,
+      "danceability": 0.52
+    },
+    "description": "Distorted electric guitars combined with mystic Sufi poetry, burning yearning, unrestrained passion.",
+    "themes": [
+      "sufism",
+      "desire",
+      "inner storm",
+      "unbound devotion"
+    ]
+  },
+  {
+    "id": "song_hi_13",
+    "title": "Pehla Nasha",
+    "original_title": "पहला नशा",
+    "artist": "Udit Narayan, Sadhana Sargam",
+    "album": "Jo Jeeta Wohi Sikandar",
+    "language": "Hindi",
+    "year": 1992,
+    "genres": [
+      "90s Bollywood",
+      "Romantic Melody"
+    ],
+    "mood_tags": [
+      "Dreamy",
+      "Nostalgic",
+      "Romantic"
+    ],
+    "audio_features": {
+      "tempo": 98,
+      "energy": 0.48,
+      "valence": 0.79,
+      "acousticness": 0.52,
+      "danceability": 0.62
+    },
+    "description": "Slow-motion teenage romance, crisp mountain breeze, timeless innocence of first love.",
+    "themes": [
+      "first love",
+      "innocence",
+      "daydreams",
+      "youth"
+    ]
+  },
+  {
+    "id": "song_hi_14",
+    "title": "Raataan Lambiyan",
+    "original_title": "रातां लंबियां",
+    "artist": "Jubin Nautiyal, Asees Kaur",
+    "album": "Shershaah",
+    "language": "Hindi",
+    "year": 2021,
+    "genres": [
+      "Romantic Pop",
+      "Acoustic Ballad"
+    ],
+    "mood_tags": [
+      "Romantic",
+      "Peaceful",
+      "Nostalgic"
+    ],
+    "audio_features": {
+      "tempo": 90,
+      "energy": 0.52,
+      "valence": 0.54,
+      "acousticness": 0.68,
+      "danceability": 0.65
+    },
+    "description": "Gentle Punjabi acoustic melody, enduring promises between parted souls, tender serenity.",
+    "themes": [
+      "enduring love",
+      "wartime letters",
+      "distance",
+      "tenderness"
+    ]
+  },
+  {
+    "id": "song_hi_15",
+    "title": "Baarishein",
+    "original_title": "बारिशें",
+    "artist": "Anuv Jain",
+    "album": "Baarishein",
+    "language": "Hindi",
+    "year": 2018,
+    "genres": [
+      "Indie Acoustic",
+      "Singer-Songwriter"
+    ],
+    "mood_tags": [
+      "Peaceful",
+      "Melancholic",
+      "Dreamy"
+    ],
+    "audio_features": {
+      "tempo": 76,
+      "energy": 0.31,
+      "valence": 0.38,
+      "acousticness": 0.92,
+      "danceability": 0.45
+    },
+    "description": "Minimal acoustic guitar and tender poetry, watching raindrops on bedroom windows, delicate yearning.",
+    "themes": [
+      "rain",
+      "intimacy",
+      "unspoken thoughts",
+      "gentle sorrow"
+    ]
+  }
+]
